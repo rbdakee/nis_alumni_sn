@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(flutter create:*)",
+      "Bash(python -c \"from app.routers.users import router; print\\(''Users OK''\\)\")",
+      "Bash(python -c \"from app.routers.educations import router; print\\(''Educations OK''\\)\")",
+      "Bash(python -c \"from app.routers.work_experiences import router; print\\(''WorkExp OK''\\)\")",
+      "Bash(python -c \"from app.routers.qr import router; print\\(''QR OK''\\)\")",
+      "Bash(flutter analyze:*)",
+      "Bash(python -c \"from app.routers.posts import router; print\\(''Posts OK''\\)\")",
+      "Bash(python -c \"from app.routers.follows import router; print\\(''Follows OK''\\)\")",
+      "Bash(grep -A 10 \"path: ''/feed''\" /c/Users/Doszhan/Desktop/pet_projects/nis_alumni/frontend/lib/app/routes.dart)"
+    ]
+  }
+}

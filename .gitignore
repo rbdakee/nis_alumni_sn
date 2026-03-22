@@ -1,0 +1,117 @@
+# ===== OS / Editor / IDE =====
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+*.iml
+
+# ===== Secrets / env / credentials =====
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa
+id_dsa
+*_rsa
+*.secret
+*.secrets
+secret.*
+secrets.*
+**/secrets/**
+*.token
+token.*
+*credentials*.json
+*service-account*.json
+
+# ===== Local runtime state / tunnels =====
+.ngrok/
+ngrok.yml
+*.pid
+*.pid.lock
+runtime/
+state/
+
+# ===== Logs / temp / cache =====
+*.log
+logs/
+log/
+*.tmp
+*.temp
+tmp/
+temp/
+.cache/
+.cache-loader/
+
+# ===== Databases / dumps / backups =====
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.sql
+*.dump
+*.bak
+*.backup
+
+# ===== Local data / uploads (do not publish) =====
+data/
+data_csv/
+uploads/
+upload/
+storage/
+media/
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+ENV/
+.eggs/
+*.egg-info/
+
+# ===== Node / JS / TS =====
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+.parcel-cache/
+dist/
+.next/
+.nuxt/
+.svelte-kit/
+coverage/
+
+# ===== Flutter / Dart =====
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub/
+.pub-cache/
+/build/
+
+# ===== Build artifacts (generic) =====
+out/
+target/
+release/
+debug/
+
+scripts/
+.claud
